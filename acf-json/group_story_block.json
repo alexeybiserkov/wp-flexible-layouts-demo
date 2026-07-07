@@ -1,0 +1,108 @@
+{
+    "key": "group_story_block",
+    "title": "Flexible Content",
+    "fields": [
+        {
+            "key": "field_story_sections",
+            "label": "Sections",
+            "name": "sections",
+            "type": "flexible_content",
+            "instructions": "Editors stack these in any order/quantity to build the section.",
+            "button_label": "Add Section",
+            "layouts": {
+                "layout_quote": {
+                    "key": "layout_quote",
+                    "name": "quote",
+                    "label": "Quote / Testimonial",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_quote_image",
+                            "label": "Image",
+                            "name": "image",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all"
+                        },
+                        {
+                            "key": "field_quote_text",
+                            "label": "Quote",
+                            "name": "text",
+                            "type": "wysiwyg",
+                            "tabs": "visual",
+                            "toolbar": "basic",
+                            "media_upload": 0
+                        },
+                        {
+                            "key": "field_quote_author",
+                            "label": "Author",
+                            "name": "author",
+                            "type": "user",
+                            "role": [],
+                            "return_format": "object"
+                        }
+                    ]
+                },
+                "layout_feature_list": {
+                    "key": "layout_feature_list",
+                    "name": "feature_list",
+                    "label": "Numbered Feature List",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_features_title",
+                            "label": "Title",
+                            "name": "title",
+                            "type": "wysiwyg",
+                            "tabs": "visual",
+                            "toolbar": "basic",
+                            "media_upload": 0
+                        },
+                        {
+                            "key": "field_features_items",
+                            "label": "Items",
+                            "name": "items",
+                            "type": "repeater",
+                            "layout": "table",
+                            "button_label": "Add Item",
+                            "sub_fields": [
+                                {
+                                    "key": "field_feature_item_text",
+                                    "label": "Text",
+                                    "name": "text",
+                                    "type": "text"
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_features_cta",
+                            "label": "CTA Button",
+                            "name": "cta_button",
+                            "type": "link",
+                            "return_format": "array"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-flexible-content.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Flexible-content field group for the \"Flexible Content\" page template: editors freely mix quote sections and numbered feature-list sections directly on a page, no block involved.",
+    "show_in_rest": 0
+}

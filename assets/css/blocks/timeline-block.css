@@ -1,0 +1,34 @@
+.timeline-block {
+    padding: 40px 0;
+}
+
+.timeline-block__title {
+    font-size: 1.5em;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.timeline-block__title--accent {
+    color: #b8542a;
+}
+
+.timeline-block__steps {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.timeline-block__step {
+    border-left: 3px solid var(--accent, #1a1a1a);
+    padding-left: 16px;
+}
+
+.timeline-block__step-number {
+    display: block;
+    font-size: 0.85em;
+    color: #666;
+}
+
+.timeline-block__step-title {
+    margin: 4px 0;
+}

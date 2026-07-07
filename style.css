@@ -1,0 +1,13 @@
+/*
+Theme Name: ACF Component Demo
+Description: Minimal WordPress theme scaffold demonstrating component-based
+             block architecture with ACF: PHP-registered fields, JSON-registered
+             fields, a flexible-content block, and template-parts organization.
+Author: Alexey Biserkov
+Version: 1.0
+*/
+
+/* This file is theme metadata only (WP requires it to exist with the header
+   above). Actual styles live in /assets/css — base.css is enqueued globally
+   in inc/setup.php, and each block's own CSS is enqueued only when that
+   block is present, wired in inc/acf/blocks.php. */
