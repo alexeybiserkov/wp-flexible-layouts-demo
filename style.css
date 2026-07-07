@@ -5,6 +5,7 @@ Description: Minimal WordPress theme scaffold demonstrating component-based
              fields, a flexible-content block, and template-parts organization.
 Author: Alexey Biserkov
 Version: 1.0
+Text Domain: acf-demo-theme
 */
 
 /* This file is theme metadata only (WP requires it to exist with the header

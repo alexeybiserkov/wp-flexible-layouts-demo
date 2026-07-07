@@ -18,8 +18,8 @@ add_action('init', function () {
 
     acf_register_block_type(array(
         'name' => 'timeline-block',
-        'title' => __('Timeline Block'),
-        'description' => __('A repeater-driven timeline with three selectable design variants.'),
+        'title' => __('Timeline Block', 'acf-demo-theme'),
+        'description' => __('A repeater-driven timeline with three selectable design variants.', 'acf-demo-theme'),
         'render_template' => 'template-parts/blocks/timeline-block.php',
         'category' => 'text',
         'icon' => 'list-view',
@@ -30,8 +30,8 @@ add_action('init', function () {
 
     acf_register_block_type(array(
         'name' => 'news-slider-block',
-        'title' => __('News Slider Block'),
-        'description' => __('Manually curated posts via a relationship field, falling back to a category filter or the latest posts.'),
+        'title' => __('News Slider Block', 'acf-demo-theme'),
+        'description' => __('Manually curated posts via a relationship field, falling back to a category filter or the latest posts.', 'acf-demo-theme'),
         'render_template' => 'template-parts/blocks/news-slider-block.php',
         'category' => 'text',
         'icon' => 'slides',

@@ -16,7 +16,7 @@ get_header();
             </article>
         <?php endwhile; ?>
     <?php else : ?>
-        <p><?php esc_html_e('Nothing found.'); ?></p>
+        <p><?php esc_html_e('Nothing found.', 'acf-demo-theme'); ?></p>
     <?php endif; ?>
 </main>
 

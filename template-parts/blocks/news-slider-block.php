@@ -1,6 +1,6 @@
 <?php
 /**
- * Renders the News Slider block (fields: inc/acf-fields-news-slider.php).
+ * Renders the News Slider block (fields: inc/acf/fields-news-slider.php).
  *
  * The point being demonstrated: a relationship field driving the query,
  * with two progressively looser fallbacks so the block never renders
@@ -56,8 +56,8 @@ $block_id = 'news-slider-' . wp_unique_id();
             <?php endif; ?>
             <?php if ($query->have_posts()) : ?>
                 <div class="news-slider-block__ctrls">
-                    <button type="button" class="news-slider-block__ctrl" data-slider-prev aria-label="<?php esc_attr_e('Previous'); ?>">&lsaquo;</button>
-                    <button type="button" class="news-slider-block__ctrl" data-slider-next aria-label="<?php esc_attr_e('Next'); ?>">&rsaquo;</button>
+                    <button type="button" class="news-slider-block__ctrl" data-slider-prev aria-label="<?php esc_attr_e('Previous', 'acf-demo-theme'); ?>">&lsaquo;</button>
+                    <button type="button" class="news-slider-block__ctrl" data-slider-next aria-label="<?php esc_attr_e('Next', 'acf-demo-theme'); ?>">&rsaquo;</button>
                 </div>
             <?php endif; ?>
         </div>
@@ -79,7 +79,7 @@ $block_id = 'news-slider-' . wp_unique_id();
                 <?php endwhile; ?>
             </div>
         <?php else : ?>
-            <p class="news-slider-block__empty"><?php esc_html_e('No posts to show yet.'); ?></p>
+            <p class="news-slider-block__empty"><?php esc_html_e('No posts to show yet.', 'acf-demo-theme'); ?></p>
         <?php endif; ?>
     </div>
 </section>
